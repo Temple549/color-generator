@@ -1,0 +1,27 @@
+
+    #control{
+        width:95%;
+        height:30px;
+        position:fixed;
+        bottom: 20px;
+        padding-left: 10px;
+        display: flex;
+        background-color: rgb(0, 0, 0, 0.4);
+        color:#fff;
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: 300;
+        
+    }
+    .input-right{
+        margin-left: auto;
+        cursor: pointer;
+    }
+    input[type="color"]{
+        cursor: pointer;
+    }
+
+    span{
+        background-color: black;
+        border-radius: 5px;
+        padding: 5px 2px 5px 2px;
+    }
